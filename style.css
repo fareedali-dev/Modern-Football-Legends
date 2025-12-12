@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: lightgoldenrodyellow;
+}
+.Biographies h1{
+     color: black;
+    text-align: center;
+    font-style: italic;
+    font-size: 2rem;
+    padding: 2rem;
+    letter-spacing: 5px;
+    background-color: lightblue;
+}
+#cristiano>img{
+      padding-top: 50px;
+    margin-left: 50rem;
+}
+#Cristiano>h2{
+    color:darkblue;
+    font-size: 2rem;
+}
+#Cristiano>p{
+    text-transform: capitalize;
+}
+#me>img{
+    padding-top: 50px;
+    padding-left: 20rem;
+    
+}
+#me>h2{
+    color:darkblue;
+    font-size: 2rem;
+     padding: 0rem 0 0 39rem;
+      margin: 0%;
+}
+#me>p{
+    text-transform: capitalize;
+    
+}
+#mba>img{
+    padding-top: 50px;
+   
+    
+}
+#mba>h2{
+    color:darkblue;
+    font-size: 2rem;
+    
+}
+#mba>p{
+    text-transform: capitalize;
+}
+#yamal>img{
+    padding-top: 50px;
+    padding-left : 34rem;
+    
+}
+#yamal>h2{
+    color:darkblue;
+    font-size: 2rem;
+     padding: 0rem 0 0 36.6rem;
+      margin: 0%;
+}
+#yamal>p{
+    text-transform: capitalize;
+}
+#nay>img{
+    padding-top: 50px;
+  
+
+}
+#nay>h2{
+    color:darkblue;
+    font-size: 2rem;
+   
+}
+#nay>p{
+    text-transform: capitalize;
+}
+#sala>img{
+    padding-top: 50pxsala;
+    padding-left: 35.5rem;
+}
+#sala>h2{
+    color:darkblue;
+    font-size: 2rem;
+   padding: 0rem 0 0 36.6rem;
+      margin: 0%;
+}
+#sala>p{
+    text-transform: capitalize;
+}
